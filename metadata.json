@@ -1,0 +1,5 @@
+{
+  "name": "LaborTrack",
+  "description": "A simple, high-contrast attendance and payment tracker designed for laborers. Tracks daily work status, contractor details, earnings, and partial payments with AI-powered financial summaries.",
+  "requestFramePermissions": []
+}
